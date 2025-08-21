@@ -1,0 +1,439 @@
+# 🚀 KnightInfotek Production Context Creator - Git Ignore
+
+# =============================================================================
+# ENVIRONMENT & CONFIGURATION
+# =============================================================================
+
+# Environment variables (never commit these!)
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# Configuration overrides
+config/local.yaml
+config/secrets.yaml
+config/*.local.yaml
+
+# =============================================================================
+# PYTHON
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# =============================================================================
+# PRODUCTION DATA & LOGS
+# =============================================================================
+
+# Production data directory
+knightinfotek_production/
+production_data/
+research_data/
+
+# Log files
+*.log
+logs/
+log/
+
+# Metrics and exports
+metrics/
+exports/
+reports/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Backup files
+backups/
+*.backup
+*.bak
+
+# =============================================================================
+# OLLAMA & AI MODELS
+# =============================================================================
+
+# Ollama models (these can be large)
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Model cache
+.cache/
+model_cache/
+
+# =============================================================================
+# OPERATING SYSTEM
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# DEVELOPMENT TOOLS
+# =============================================================================
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# =============================================================================
+# SECURITY & SECRETS
+# =============================================================================
+
+# API keys and secrets
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.csr
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# GPG keys
+*.gpg
+*.asc
+
+# =============================================================================
+# DOCKER & CONTAINERS
+# =============================================================================
+
+# Docker
+.dockerignore
+Dockerfile.prod
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# =============================================================================
+# MONITORING & ALERTS
+# =============================================================================
+
+# Prometheus
+prometheus_data/
+prometheus.yml.local
+
+# Grafana
+grafana_data/
+grafana.ini.local
+
+# Alert manager
+alertmanager_data/
+alertmanager.yml.local
+
+# =============================================================================
+# TESTING & QUALITY
+# =============================================================================
+
+# Test coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Pytest
+.pytest_cache/
+.pytest_cache/
+
+# Tox
+.tox/
+
+# Coverage
+.coverage.*
+cover/
+
+# =============================================================================
+# BUILD & DEPLOYMENT
+# =============================================================================
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Deployment
+deploy/
+deployment/
+*.deploy
+
+# CI/CD
+.ci/
+.cd/
+
+# =============================================================================
+# DATABASES
+# =============================================================================
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL
+*.sql
+*.dump
+
+# MySQL
+*.sql
+
+# =============================================================================
+# NETWORK & PROXY
+# =============================================================================
+
+# Proxy settings
+.proxy
+proxy.conf
+
+# Network configs
+network.conf
+*.network
+
+# =============================================================================
+# BACKUP & RECOVERY
+# =============================================================================
+
+# Backup files
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.7z
+*.rar
+
+# Recovery files
+*.recovery
+*.restore
+
+# =============================================================================
+# CUSTOM PATTERNS
+# =============================================================================
+
+# Add your custom patterns here
+# custom_patterns/
+
+# =============================================================================
+# NOTES
+# =============================================================================
+
+# This .gitignore file is designed to:
+# 1. Protect sensitive information (API keys, secrets, configs)
+# 2. Exclude large files (AI models, data, logs)
+# 3. Ignore development artifacts and temporary files
+# 4. Maintain a clean repository structure
+# 5. Follow security best practices
+
+# If you need to include specific files that are ignored:
+# git add -f filename
+# Or add exceptions with !filename
